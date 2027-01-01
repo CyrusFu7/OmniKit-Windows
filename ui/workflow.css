@@ -1,0 +1,266 @@
+.dialog.wide {
+  width: min(740px, 94vw);
+}
+.workflow .segments,
+.tplList,
+.flowGo,
+.fileMeta,
+.tplActions,
+.workflow summary,
+.workflow .filesScroll label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.workflow .segments {
+  background: var(--soft);
+  padding: 4px;
+  border: 1px solid var(--line);
+  gap: 4px;
+  border-radius: 14px;
+  margin-bottom: 18px;
+}
+.segments button {
+  flex: 1;
+  border-radius: 10px;
+  height: 34px;
+}
+.segments [aria-pressed="true"] {
+  background: var(--panel);
+  box-shadow: 0 1px 4px #1313131c;
+  color: var(--green);
+  font-weight: 600;
+}
+.twocol {
+  display: grid;
+  gap: 0 14px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.workflow details {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 0 15px;
+  margin-bottom: 10px;
+}
+.workflow summary {
+  cursor: pointer;
+  list-style: none;
+  min-height: 50px;
+  font-weight: 550;
+}
+.workflow summary::-webkit-details-marker {
+  display: none;
+}
+.workflow summary span,
+.fileMeta span,
+.flowGo span {
+  margin-left: auto;
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--muted);
+}
+.workflow summary svg:last-child {
+  width: 15px;
+  color: var(--quiet);
+  transition: transform 0.2s;
+}
+.workflow details[open] summary svg:last-child {
+  transform: rotate(90deg);
+}
+.workflow details[open] summary {
+  margin-bottom: 7px;
+}
+.workflow details > .field,
+.workflow .fine,
+.workflow .fileMeta {
+  font-size: 13px;
+}
+.workflow .fine {
+  margin: 0 0 12px;
+}
+.flowGo {
+  padding-top: 10px;
+  justify-content: space-between;
+}
+.flowGo span,
+.fileMeta span {
+  margin-left: 0;
+}
+.flowGo .primary {
+  height: 42px;
+}
+.workflow .sources {
+  margin: 0 0 12px;
+}
+.fileMeta {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+.fileMeta button,
+.backLink {
+  color: var(--green);
+}
+.filesScroll {
+  max-height: 175px;
+  overflow: auto;
+  margin: 0 0 14px;
+}
+.filesScroll label {
+  border-top: 1px solid var(--line);
+  cursor: pointer;
+  padding: 6px 0;
+  word-break: break-all;
+}
+.filesScroll input {
+  flex: none;
+}
+.budget {
+  height: 5px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: var(--hover);
+  margin-bottom: 10px;
+}
+.budget div {
+  height: 100%;
+  background: var(--green);
+}
+.tplList,
+.tplActions {
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+.tplList button {
+  padding: 6px 11px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+  min-height: 36px;
+}
+.tplList button[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--green) 9%, var(--bg));
+  color: var(--green);
+  border-color: color-mix(in srgb, var(--green) 50%, var(--bg));
+}
+.tplActions {
+  justify-content: space-between;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--line);
+}
+.backLink {
+  margin: 3px 0 9px;
+}
+.flowOutput details.briefOnly {
+  margin: 18px 0 0;
+}
+.flowOutput details .outline {
+  margin-bottom: 16px;
+}
+.flowOutput textarea {
+  max-height: 42dvh;
+}
+.newMark {
+  position: absolute;
+  right: 50px;
+  top: 20px;
+  font-size: 11px;
+  line-height: 19px;
+  padding: 0 7px;
+  font-weight: 550;
+  border-radius: 8px;
+  color: var(--green);
+  background: color-mix(in srgb, var(--green) 8%, var(--bg));
+}
+.rows .newMark {
+  display: none;
+}
+@media (max-width: 620px) {
+  .twocol {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .newMark {
+    right: 38px;
+    top: 16px;
+    font-size: 10px;
+  }
+  .workflow summary {
+    font-size: 13px;
+    gap: 6px;
+  }
+  .workflow details {
+    padding-inline: 10px;
+  }
+  .flowGo {
+    gap: 4px;
+    flex-wrap: wrap;
+  }
+  .flowGo .primary {
+    padding: 0 10px;
+  }
+  .workflow .fine,
+  .flowGo span {
+    font-size: 12px;
+  }
+  .dialog.wide {
+    max-height: 94dvh;
+  }
+  .tplList {
+    gap: 6px;
+  }
+  .workflow .field textarea {
+    font-size: 14px;
+  }
+}
+.loadText {
+  float: right;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  color: var(--green);
+  font-size: 13px;
+  gap: 5px;
+}
+.loadText svg {
+  width: 15px;
+}
+.dialog .field:has(.loadText) textarea {
+  clear: both;
+}
+.loadText input[hidden] {
+  display: none;
+}
+.backups,
+.backups label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.backups {
+  margin-bottom: 6px;
+  font-size: 13px;
+}
+.backups span {
+  margin-right: auto;
+}
+.backups label,
+.backups button {
+  cursor: pointer;
+  color: var(--green);
+  gap: 4px;
+}
+.backups svg {
+  width: 15px;
+}
+.tplList {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+.dialog .field:has(.loadText) {
+  display: flow-root;
+}
+.dialog .field:has(.loadText) textarea {
+  margin-top: 9px;
+}

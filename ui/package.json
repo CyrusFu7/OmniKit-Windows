@@ -1,0 +1,37 @@
+{
+  "name": "omnikit-windows",
+  "version": "1.1.0",
+  "description": "OmniKit for Windows · 本地开发和文件工具",
+  "scripts": {
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "CyrusFu",
+  "type": "module",
+  "dependencies": {
+    "diff": "^10.0.1",
+    "dompurify": "^3.5.2",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.96.0",
+    "marked": "^18.4.4",
+    "papaparse": "^5.7.2",
+    "pdf-lib": "^1.17.1",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "turndown": "^7.2.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1",
+    "pe-library": "2.0.3",
+    "playwright-core": "1.66.1",
+    "prettier": "^3.10.3",
+    "resedit": "^3.1.1",
+    "vite": "^8.4.6"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "private": true
+}

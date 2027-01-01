@@ -1,0 +1,9 @@
+/OmniKit/
+/src/dist/
+/scratch/
+/ui/dist/
+/ui/node_modules/
+/installed-files.nsh
+*.zip
+*.exe
+.env*
