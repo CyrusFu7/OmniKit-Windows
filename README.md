@@ -3,6 +3,7 @@
   <h1>OmniKit for Windows</h1>
   <p><b>把项目进度、源码和报错整理成一份能交给 Codex 的 Markdown 文档。</b></p>
   <p>41 项本地工具 · Windows 10 / 11 x64 · 中文界面 · 无需账号或 API 密钥</p>
+  <p><i>An offline Windows toolkit for Codex handoffs, Git reviews, test reports and batch file processing.</i></p>
   <p>
     <a href="https://github.com/CyrusFu7/OmniKit-Windows/releases/download/v1.1.0/OmniKit-Setup-1.1.0-x64.exe"><b>下载安装版</b></a>　·　
     <a href="https://github.com/CyrusFu7/OmniKit-Windows/releases/download/v1.1.0/OmniKit-1.1.0-Windows-x64.zip"><b>下载免安装版</b></a>　·　
@@ -62,7 +63,16 @@ OmniKit 是一款面向开发者和 Codex 用户的 Windows 离线工具箱。�
 - 桌面端在本机处理文件和文本，不收集使用统计。没有自动云同步或模型调用。交接材料由你决定何时分享。
 - 收藏、最近使用、偏好和主动保存的模板保留在本机。关闭工具前请保存需要的结果。
 - 源码打包最多 300 个文件，每个不超过 512 KB，合计不超过 2 MB。另存为单次上限为 256 MB。自动遮盖可能遗漏敏感信息，分享前请检查源码、日志和模板正文。
-- v1.1.0 尚未进行 Windows 代码签名。请核对 [SHA-256 校验值](docs/SHA256SUMS.txt)，并保留系统安全防护。安装和卸载仍需 Windows 真机验证。
+- v1.1.0 尚未进行 Windows 代码签名。请核对 [SHA-256 校验值](https://github.com/CyrusFu7/OmniKit-Windows/releases/download/v1.1.0/SHA256SUMS.txt)，并保留系统安全防护。安装和卸载仍需 Windows 真机验证。
+
+### 如何核对下载文件
+
+在下载目录里打开 PowerShell，按下载的文件选择一条命令，检查输出是否与本版本的 `SHA256SUMS.txt` 一致。
+
+```powershell
+Get-FileHash .\OmniKit-Setup-1.1.0-x64.exe -Algorithm SHA256
+Get-FileHash .\OmniKit-1.1.0-Windows-x64.zip -Algorithm SHA256
+```
 
 ## 本地构建
 

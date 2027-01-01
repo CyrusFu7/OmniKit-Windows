@@ -10,7 +10,7 @@ permissions:
 jobs:
   package:
     runs-on: windows-latest
-    timeout-minutes: 20
+    timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
         with:
@@ -33,9 +33,9 @@ jobs:
         working-directory: ui
         shell: pwsh
         run: |
-          node smoke.mjs ..\OmniKit\OmniKit.exe
+          node smoke.mjs (Resolve-Path ..\OmniKit\OmniKit.exe).Path
           if ($LASTEXITCODE) { throw 'Smoke test failed' }
-          node newtools.mjs win ..\OmniKit\OmniKit.exe
+          node newtools.mjs win (Resolve-Path ..\OmniKit\OmniKit.exe).Path
       - name: Generate checksums
         shell: pwsh
         run: |

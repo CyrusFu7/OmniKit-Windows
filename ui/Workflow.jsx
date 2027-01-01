@@ -28,7 +28,7 @@ import {
   inspectFiles,
   sourceLimit,
   fillTemplate,
-} from "./workflow";
+} from "./workflow.js";
 import "./workflow.css";
 const init = {
   goal: "",

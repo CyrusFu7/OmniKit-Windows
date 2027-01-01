@@ -24,7 +24,7 @@ import {
 } from "lucide-react";
 import { copy, download } from "./tools";
 import { names, allow, fileName, generate, ignores } from "./coding";
-import { Workflow } from "./Workflow";
+import { Workflow } from "./Workflow.jsx";
 import { devTools } from "./developer";
 import { verifyTools } from "./verification";
 import {
